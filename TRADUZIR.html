@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tradução - Pemba Kusikizana</title>
+
+    <link rel="stylesheet" href="CSS/traducao.CSS">
+</head>
+
+<body>
+
+    <main class="pagina">
+
+        <!-- CABEÇALHO -->
+        <header class="cabecalho">
+
+            <div class="marca">
+
+                <img src="C:\Users\usuar\Desktop\PEMBA_KUSIKIZANA1\KUSIKIZANA1\Imagens\CAPA_PEMBA_KUSIKIZANA.png" alt="Logotipo" Width="70" height="69">
+
+                <div class="nome-marca">
+                    <h1>PEMBA <span>KUSIKIZANA</span></h1>
+                    <p>Línguas locais que nos unem!</p>
+                </div>
+
+            </div>
+
+            <!-- NAVEGAÇÃO -->
+            <nav class="navegacao">
+
+                <a href="Home.html" class="item-menu">
+                    <span class="icone">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 1024 1024">
+	<path d="M0 0h1024v1024H0z" fill="none" />
+	<path fill="currentColor" d="M946.5 505L534.6 93.4a31.93 31.93 0 0 0-45.2 0L77.5 505c-12 12-18.8 28.3-18.8 45.3c0 35.3 28.7 64 64 64h43.4V908c0 17.7 14.3 32 32 32H448V716h112v224h265.9c17.7 0 32-14.3 32-32V614.3h43.4c17 0 33.3-6.7 45.3-18.8c24.9-25 24.9-65.5-.1-90.5" />
+</svg>
+                    </span>
+                    <span>Início</span>
+                </a>
+
+                <a href="pre_feitas.html" class="item-menu">
+                    <span class="icone">
+                         <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 2048 2048">
+	<path d="M0 0h2048v2048H0z" fill="none" />
+	<path fill="currentColor" d="M256 0h1536v2048H256zm1408 1920V128H384v1792zM1536 384v128H768V384zm-128 384v128H768V768zm-256 384v128H768v-128zm384 384v128H768v-128zM640 384v128H512V384zm0 384v128H512V768zm0 384v128H512v-128zm0 384v128H512v-128z" />
+</svg>
+                    </span>
+                    <span>Pré-Feitas</span>
+                </a>
+
+                <a href="Menu.html" class="item-menu">
+                    <span class="icone menu-icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M3 5H21 M3 12H21 M3 19H21"
+                                  fill="none"
+                                  stroke="currentColor"
+                                  stroke-width="3"
+                                  stroke-linecap="round"/>
+                        </svg>
+                    </span>
+                    <span>Menu</span>
+                </a>
+
+            </nav>
+
+        </header>
+
+        <!-- TÍTULO -->
+        <h2 class="titulo">Tradução</h2>
+
+        <!-- ÁREA DE TRADUÇÃO -->
+        <section class="area-traducao">
+
+            <!-- TEXTO DE ORIGEM -->
+            <div class="grupo-texto">
+
+                <label for="textoOrigem" id="rotuloOrigem">
+                    De Emakhuwa
+                </label>
+
+                <div class="caixa-texto origem">
+
+                    <textarea
+                        id="textoOrigem"
+                        placeholder="muantikhе va..."
+                    ></textarea>
+
+                    <div class="acoes">
+
+                        <button
+                            type="button"
+                            id="ouvirOrigem"
+                            title="Ouvir texto original"
+                            aria-label="Ouvir texto original">
+
+                            <svg viewBox="0 0 24 24">
+                                <path d="M3 10V14H6L11 19V5L6 10Z"/>
+                                <path d="M14 9C16 11 16 13 14 15"
+                                      fill="none"
+                                      stroke="currentColor"
+                                      stroke-width="2"/>
+                                <path d="M17 6C21 10 21 14 17 18"
+                                      fill="none"
+                                      stroke="currentColor"
+                                      stroke-width="2"/>
+                            </svg>
+
+                        </button>
+
+                        <button
+                            type="button"
+                            id="microfone"
+                            title="Microfone"
+                            aria-label="Microfone">
+
+                            <svg viewBox="0 0 24 24">
+                                <rect x="9" y="2" width="6" height="13"
+                                      rx="3"/>
+                                <path d="M5 11V12A7 7 0 0 0 19 12V11
+                                         M12 19V22 M8 22H16"
+                                      fill="none"
+                                      stroke="currentColor"
+                                      stroke-width="2"
+                                      stroke-linecap="round"/>
+                            </svg>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- SETAS -->
+            <div class="setas" aria-label="Direção da tradução">
+                <span>↑</span><span>↓</span>
+            </div>
+
+            <!-- TEXTO DESTINO -->
+            <div class="grupo-texto">
+
+                <label for="textoDestino" id="rotuloDestino">
+                    Para Português
+                </label>
+
+                <div class="caixa-texto destino">
+
+                    <textarea
+                        id="textoDestino"
+                        placeholder="A tradução aparecerá aqui..."
+                        readonly
+                    ></textarea>
+
+                    <div class="acoes">
+
+                        <button
+                            type="button"
+                            id="ouvirDestino"
+                            title="Ouvir tradução"
+                            aria-label="Ouvir tradução">
+
+                            <svg viewBox="0 0 24 24">
+                                <path d="M3 10V14H6L11 19V5L6 10Z"/>
+                                <path d="M14 9C16 11 16 13 14 15"
+                                      fill="none"
+                                      stroke="currentColor"
+                                      stroke-width="2"/>
+                                <path d="M17 6C21 10 21 14 17 18"
+                                      fill="none"
+                                      stroke="currentColor"
+                                      stroke-width="2"/>
+                            </svg>
+
+                        </button>
+
+                        <button
+                            type="button"
+                            id="copiar"
+                            title="Copiar tradução"
+                            aria-label="Copiar tradução">
+
+                            <svg viewBox="0 0 24 24">
+                                <rect x="8" y="7" width="12" height="15"
+                                      rx="2"
+                                      fill="none"
+                                      stroke="currentColor"
+                                      stroke-width="2"/>
+                                <path d="M16 4V3H5V18H6"
+                                      fill="none"
+                                      stroke="currentColor"
+                                      stroke-width="2"/>
+                            </svg>
+
+                        </button>
+
+                        <button
+                            type="button"
+                            id="favorito"
+                            title="Guardar nos favoritos"
+                            aria-label="Guardar nos favoritos">
+
+                            <svg viewBox="0 0 24 24">
+                                <path d="M20.8 4.6A5.5 5.5 0 0 0 13 4.6
+                                         L12 5.6L11 4.6A5.5 5.5 0 0 0 3.2 12.4
+                                         L12 21L20.8 12.4A5.5 5.5 0 0 0 20.8 4.6Z"
+                                      fill="none"
+                                      stroke="currentColor"
+                                      stroke-width="1.8"/>
+                            </svg>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- MENSAGEM DO JAVASCRIPT -->
+            <p id="mensagem" aria-live="polite"></p>
+
+            <!-- BOTÃO TRADUZIR -->
+            <button type="button" id="btnTraduzir">
+                Traduzir
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- JAVASCRIPT EXTERNO -->
+    <script src="JS/traducao.JS"></script>
+
+</body>
+</html>
