@@ -1,0 +1,519 @@
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: #f4f4f4;
+    color: #000;
+    min-height: 100vh;
+    padding: 25px;
+}
+
+
+/* CABEÇALHO */
+
+.cabecalho {
+    width: 90%;
+    max-width: 1270px;
+    min-height: 107px;
+    margin: 0 auto 12px;
+    padding: 5px 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    background-color: #fff;
+}
+
+
+/* MARCA E LOGÓTIPO */
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.marca img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.nome-marca h1 {
+    font-size: 38px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.nome-marca h1 span {
+    color: #319b2c;
+}
+
+.nome-marca p {
+    font-size: 17px;
+    margin-top: 4px;
+}
+
+
+/* NAVEGAÇÃO */
+
+.navegacao {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 25px;
+}
+
+.item-menu {
+    min-width: 55px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+
+    color: #000;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.item-menu svg {
+    width: 36px;
+    height: 36px;
+    fill: currentColor;
+}
+
+.item-menu:hover {
+    color: #319b2c;
+}
+
+
+/* PÁGINA PRINCIPAL */
+
+.pagina {
+    width: 90%;
+    max-width: 1270px;
+    min-height: 650px;
+
+    margin: 0 auto;
+    padding: 35px 42px 40px;
+
+    background-color: #fff;
+    border-radius: 9px;
+}
+
+
+/* TÍTULO PRINCIPAL */
+
+.titulo-principal {
+    text-align: center;
+    font-size: 27px;
+    font-weight: normal;
+    margin-bottom: 23px;
+}
+
+
+/* CATEGORIAS */
+
+.categorias {
+    width: 100%;
+}
+
+.subtitulo {
+    font-size: 23px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+
+/* LINHAS DAS CATEGORIAS */
+
+.categoria {
+    width: 100%;
+    min-height: 85px;
+
+    display: flex;
+    align-items: center;
+    gap: 22px;
+
+    padding: 10px 15px;
+
+    border-bottom: 1px solid #b5b5b5;
+}
+
+
+/* ÍCONES CIRCULARES */
+
+.icone-categoria {
+    width: 52px;
+    height: 52px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icone-categoria svg {
+    width: 34px;
+    height: 34px;
+
+    fill: none;
+    stroke: white;
+    stroke-width: 2;
+
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+
+/* CORES DAS CATEGORIAS */
+
+.saudacoes {
+    background-color: #319b2c;
+}
+
+.mercado {
+    background-color: #319b2c;
+}
+
+.restaurante {
+    background-color: #e4f000;
+}
+
+.saude {
+    background-color: #ff2929;
+}
+
+.viagens {
+    background-color: #20b7dc;
+}
+
+
+/* NOMES E QUANTIDADES */
+
+.informacao-categoria {
+    flex: 1;
+    min-width: 0;
+    align-self: stretch;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.nome-categoria {
+    font-size: 21px;
+    padding-top: 3px;
+}
+
+.quantidade {
+    font-size: 17px;
+    text-align: center;
+}
+
+
+/* SETAS */
+
+.seta {
+    width: 35px;
+    height: 40px;
+
+    flex-shrink: 0;
+
+    border: none;
+    background: transparent;
+
+    font-family: Arial, sans-serif;
+    font-size: 35px;
+    font-weight: normal;
+
+    color: #000;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: color 0.2s, transform 0.2s;
+}
+
+.seta:hover {
+    color: #319b2c;
+    transform: translateX(3px);
+}
+
+
+/* PAINEL DE FRASES */
+
+.painel-frases {
+    position: relative;
+
+    width: 100%;
+    margin-top: 26px;
+    padding: 22px;
+
+    border: 1px solid #d7e2d7;
+    border-radius: 12px;
+
+    background-color: #fbfffb;
+}
+
+
+/* ESCONDER O PAINEL */
+
+.painel-frases[hidden] {
+    display: none;
+}
+
+
+/* TÍTULO DO PAINEL */
+
+.painel-frases h2 {
+    font-size: 27px;
+    color: #319b2c;
+    margin-bottom: 12px;
+}
+
+
+/* BOTÃO DE FECHAR */
+
+.fechar {
+    position: absolute;
+    top: 12px;
+    right: 17px;
+
+    width: 30px;
+    height: 30px;
+
+    border: none;
+    background: transparent;
+
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: normal;
+
+    cursor: pointer;
+}
+
+.fechar:hover {
+    color: #319b2c;
+}
+
+
+/* INSTRUÇÃO */
+
+.instrucao {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+
+/* LISTA DE FRASES */
+
+.lista-frases {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+/* BOTÕES DAS FRASES CRIADOS PELO JS */
+
+.frase {
+    width: 100%;
+    min-height: 49px;
+
+    padding: 12px 15px;
+
+    border: 1px solid #dedede;
+    border-radius: 7px;
+
+    background-color: #fff;
+    color: #000;
+
+    text-align: left;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+
+    cursor: pointer;
+
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.frase:hover {
+    background-color: #eff9ec;
+    border-color: #319b2c;
+}
+
+.frase:focus-visible {
+    outline: 2px solid #319b2c;
+    outline-offset: 2px;
+}
+
+
+/* RESULTADO DA TRADUÇÃO */
+
+.resultado-traducao {
+    margin-top: 18px;
+    padding: 15px;
+
+    border-radius: 8px;
+    border-left: 4px solid #319b2c;
+
+    background-color: #edf8e9;
+}
+
+#traducao {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+
+/* TABLETS */
+
+@media (max-width: 1000px) {
+
+    .cabecalho {
+        width: 96%;
+        padding: 10px 15px;
+    }
+
+    .pagina {
+        width: 96%;
+        padding: 30px;
+    }
+
+    .nome-marca h1 {
+        font-size: 28px;
+    }
+
+    .marca {
+        gap: 12px;
+    }
+
+    .marca img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .navegacao {
+        gap: 15px;
+    }
+
+}
+
+
+/* TELEMÓVEIS */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .cabecalho {
+        width: 100%;
+        flex-direction: column;
+        padding: 15px 10px;
+        gap: 20px;
+    }
+
+    .marca {
+        flex-direction: column;
+        text-align: center;
+        gap: 8px;
+    }
+
+    .nome-marca h1 {
+        font-size: 25px;
+        white-space: normal;
+    }
+
+    .nome-marca p {
+        font-size: 15px;
+    }
+
+    .navegacao {
+        width: 100%;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    .pagina {
+        width: 100%;
+        padding: 25px 15px;
+    }
+
+    .titulo-principal {
+        font-size: 24px;
+    }
+
+    .subtitulo {
+        font-size: 21px;
+    }
+
+    .categoria {
+        min-height: 78px;
+        gap: 12px;
+        padding: 10px 5px;
+    }
+
+    .icone-categoria {
+        width: 45px;
+        height: 45px;
+    }
+
+    .icone-categoria svg {
+        width: 29px;
+        height: 29px;
+    }
+
+    .nome-categoria {
+        font-size: 17px;
+    }
+
+    .quantidade {
+        font-size: 14px;
+    }
+
+    .seta {
+        width: 25px;
+        font-size: 30px;
+    }
+
+    .painel-frases {
+        padding: 18px 12px;
+    }
+
+    .painel-frases h2 {
+        font-size: 23px;
+        padding-right: 25px;
+    }
+
+    .instrucao {
+        font-size: 15px;
+    }
+
+    .frase {
+        font-size: 15px;
+        padding: 12px;
+    }
+
+    #traducao {
+        font-size: 15px;
+    }
+
+}
